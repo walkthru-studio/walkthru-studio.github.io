@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Walkthru Studio</title>
+<meta name="claude:search" content="A one-page studio site for Walkthru Studio, which turns architectural renders into drone-style flythrough videos for property developers and agencies. Visitors watch example clips, read how the process works, see the offer from a free trial video to monthly content, and find what to send. Bilingual English and Russian, styled like a blue-hour architecture film sheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* Style after the Omnya Lab site (friend's permission): full-bleed video hero, huge light white type, warm paper, rust pill. */
+:root{--paper:#edeae4;--ink:#111;--mute:#5d5a55;--rust:#b8613c;--line:#d9d4cb;--card:#f6f4f0;--dark:#151412}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Inter,-apple-system,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Inter,-apple-system,sans-serif;line-height:1;margin:0;text-wrap:balance}
+h1{font-size:clamp(44px,8vw,118px);font-weight:300;letter-spacing:-.045em}
+h2{font-size:clamp(34px,5vw,64px);font-weight:300;letter-spacing:-.04em;margin-bottom:28px}
+h3{font-size:20px;font-weight:500;letter-spacing:-.01em}
+p{margin:0 0 12px;max-width:62ch}
+a{color:inherit}
+.band{padding:clamp(48px,7vw,110px) max(5vw,16px)}
+.wrap{max-width:1280px;margin:0 auto}
+header{position:relative;min-height:100svh;color:#fff;display:flex;flex-direction:column;overflow:hidden;background:#222}
+header>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+header::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,0) 30%,rgba(0,0,0,.1) 60%,rgba(0,0,0,.55))}
+nav,.hero{position:relative;z-index:1}
+nav{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:20px max(5vw,16px)}
+.logo{font-size:20px;letter-spacing:-.02em;font-weight:500}.logo span{font-weight:300;opacity:.85}
+.navr{display:flex;gap:10px;align-items:center}
+.lang{display:flex;gap:2px}
+.lang button{min-height:44px;min-width:44px;border:0;background:transparent;color:rgba(255,255,255,.7);font:500 14px Inter;cursor:pointer}
+.lang button[aria-pressed=true]{color:#fff;text-decoration:underline;text-underline-offset:5px}
+.pill{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:999px;background:var(--rust);color:#fff;font:500 14px Inter;text-decoration:none}
+button:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.hero{margin-top:auto;padding:0 max(5vw,16px) clamp(32px,6vw,72px)}
+.lead{font-size:clamp(17px,1.6vw,21px);color:rgba(255,255,255,.9);margin-top:22px;max-width:46ch}
+.facts{display:flex;flex-wrap:wrap;gap:10px 40px;margin-top:28px;font-size:14px;color:rgba(255,255,255,.85)}
+.facts strong{display:block;font-size:32px;font-weight:300;letter-spacing:-.03em;color:#fff}
+.tag{position:absolute;z-index:1;right:max(5vw,16px);bottom:24px;font-size:12px;color:rgba(255,255,255,.75)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;counter-reset:s;border-top:1px solid var(--line)}
+.step{padding:28px 20px 8px 0}
+.step::before{counter-increment:s;content:"0" counter(s);display:block;font-size:14px;color:var(--rust);margin-bottom:18px}
+.step p{color:var(--mute);margin:10px 0 0;font-size:15px}
+.ladder{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.rung{border-radius:20px;padding:26px 22px;background:var(--card);display:flex;flex-direction:column;gap:10px;min-height:300px}
+.rung:nth-child(4){background:var(--dark);color:#f2efe9}
+.rung .for{font-size:15px;color:var(--mute)}.rung:nth-child(4) .for{color:#b9b3a9}
+.price{font-size:17px;font-weight:500;margin-top:auto}
+.rung:nth-child(1) .price{color:var(--rust)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+ul.clean{list-style:none;padding:0;margin:0}
+ul.clean li{padding:16px 0;border-bottom:1px solid var(--line)}
+.second{display:flex;gap:20px;align-items:flex-start}
+.second video{width:170px;aspect-ratio:9/16;object-fit:cover;border-radius:20px;flex:none;background:#ccc}
+.note{font-size:13px;color:var(--mute);margin-top:16px}
+footer.band{background:var(--dark);color:#f2efe9}
+footer .row{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:flex-end}
+.contact{font-size:18px}.contact span{display:block;font-size:14px;color:#b9b3a9}
+@media(max-width:900px){.steps,.ladder{grid-template-columns:repeat(2,minmax(0,1fr))}.rung{min-height:0}}
+@media(max-width:600px){.two{grid-template-columns:minmax(0,1fr)}.steps,.ladder{grid-template-columns:minmax(0,1fr)}.second{flex-direction:column}.second video{width:100%;max-width:240px}}
+</style>
+</head>
+<body>
+<header>
+ <video src="r_towers.mp4" autoplay muted loop playsinline preload="auto" aria-label="Example flythrough video"></video>
+ <nav>
+  <div class="logo">walkthru <span>studio</span></div>
+  <div class="navr">
+   <div class="lang" role="group" aria-label="Language"><button id="b-en" aria-pressed="true">EN</button><button id="b-ru" aria-pressed="false">RU</button></div>
+   <a class="pill" href="#contact" data-en="Free trial video" data-ru="Пробный ролик">Free trial video</a>
+  </div>
+ </nav>
+ <div class="hero">
+  <h1 data-en="Your renders, flown into the apartment" data-ru="Ваши рендеры — пролётом в квартиру">Your renders, flown into the apartment</h1>
+  <p class="lead" data-en="One drone-style shot: the camera flies up to your building, over the terrace and into the living room. From the renders you already have, in 2–3 days." data-ru="Один кадр как с дрона: камера подлетает к дому, проходит над террасой и заходит в гостиную. Из рендеров, которые у вас уже есть, за 2–3 дня.">One drone-style shot: the camera flies up to your building, over the terrace and into the living room. From the renders you already have, in 2–3 days.</p>
+  <div class="facts">
+   <div><strong>2–3</strong><span data-en="days to a finished video" data-ru="дня до готового ролика">days to a finished video</span></div>
+   <div><strong>9:16</strong><span data-en="ready for Reels and ads" data-ru="готово для Reels и рекламы">ready for Reels and ads</span></div>
+   <div><strong>0</strong><span data-en="new 3D modelling" data-ru="нового 3D-моделирования">new 3D modelling</span></div>
+  </div>
+ </div>
+ <div class="tag" data-en="Example of the method" data-ru="Пример метода">Example of the method</div>
+</header>
+
+<section class="band"><div class="wrap">
+ <h2 data-en="How it works" data-ru="Как это делается">How it works</h2>
+ <div class="steps">
+  <div class="step"><h3 data-en="You send renders" data-ru="Вы присылаете рендеры">You send renders</h3><p data-en="2–3 facade views, 1–2 interiors and a floor plan. Nothing new to shoot." data-ru="2–3 вида фасада, 1–2 интерьера и план этажа. Снимать ничего не нужно.">2–3 facade views, 1–2 interiors and a floor plan. Nothing new to shoot.</p></div>
+  <div class="step"><h3 data-en="We set start and end" data-ru="Задаём начало и конец">We set start and end</h3><p data-en="An aerial frame of the building at blue hour and the room where the flight lands, both true to your design." data-ru="Кадр дома с высоты в синий час и комната, где заканчивается полёт. Оба точно по вашему проекту.">An aerial frame of the building at blue hour and the room where the flight lands, both true to your design.</p></div>
+  <div class="step"><h3 data-en="The flight" data-ru="Пролёт">The flight</h3><p data-en="One continuous shot between the two frames, then room by room, each clip starting on the last frame of the one before." data-ru="Один непрерывный кадр между ними, дальше комната за комнатой, каждый клип начинается с последнего кадра предыдущего.">One continuous shot between the two frames, then room by room, each clip starting on the last frame of the one before.</p></div>
+  <div class="step"><h3 data-en="You approve" data-ru="Вы утверждаете">You approve</h3><p data-en="We check every frame against your renders. Nothing is published without your written OK." data-ru="Каждый кадр сверяем с рендерами. Ничего не публикуется без вашего письменного согласия.">We check every frame against your renders. Nothing is published without your written OK.</p></div>
+ </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+ <h2 data-en="Start small, grow when it works" data-ru="Начните с малого, расширяйте, когда сработает">Start small, grow when it works</h2>
+ <div class="ladder">
+  <div class="rung"><h3 data-en="Trial flythrough" data-ru="Пробный пролёт">Trial flythrough</h3><div class="for" data-en="One 20–30 s video of one project." data-ru="Один ролик 20–30 с по одному проекту.">One 20–30 s video of one project.</div><div class="price" data-en="Free — you cover generation (about $30)" data-ru="Бесплатно — вы оплачиваете генерацию (около $30)">Free — you cover generation (about $30)</div></div>
+  <div class="rung"><h3 data-en="Launch pack" data-ru="Пакет запуска">Launch pack</h3><div class="for" data-en="For developers opening sales: flythrough, room tours, ad cuts in three formats." data-ru="Для застройщика на старте продаж: пролёт, туры по комнатам, нарезки для рекламы в трёх форматах.">For developers opening sales: flythrough, room tours, ad cuts in three formats.</div><div class="price" data-en="Price on request" data-ru="Цена по запросу">Price on request</div></div>
+  <div class="rung"><h3 data-en="Monthly content" data-ru="Контент каждый месяц">Monthly content</h3><div class="for" data-en="For agencies with a steady flow of listings: 8–12 Reels a month in the formats that are working in your market right now." data-ru="Для агентств с постоянным потоком объектов: 8–12 Reels в месяц в форматах, которые сейчас работают на вашем рынке.">For agencies with a steady flow of listings: 8–12 Reels a month in the formats that are working in your market right now.</div><div class="price" data-en="Price on request" data-ru="Цена по запросу">Price on request</div></div>
+  <div class="rung"><h3 data-en="Your own system" data-ru="Своя система">Your own system</h3><div class="for" data-en="Set up on your account: finds Reels that went viral in your niche, explains why, remakes the idea with your projects, an avatar of your sales manager (with consent), scheduled publishing." data-ru="Ставится на ваш аккаунт: находит Reels, которые залетели в вашей нише, объясняет почему, переделывает идею под ваши проекты, аватар вашего менеджера (с его согласия), публикация по расписанию.">Set up on your account: finds Reels that went viral in your niche, explains why, remakes the idea with your projects, an avatar of your sales manager (with consent), scheduled publishing.</div><div class="price" data-en="Price on request" data-ru="Цена по запросу">Price on request</div></div>
+ </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap two">
+ <div>
+  <h2 data-en="What we need from you" data-ru="Что нужно от вас">What we need from you</h2>
+  <ul class="clean">
+   <li data-en="Renders of the facade and 1–2 interiors, the higher the resolution the better." data-ru="Рендеры фасада и 1–2 интерьеров, чем выше разрешение, тем лучше.">Renders of the facade and 1–2 interiors, the higher the resolution the better.</li>
+   <li data-en="A floor plan, so the flight enters the right unit." data-ru="План этажа, чтобы полёт зашёл в нужную квартиру.">A floor plan, so the flight enters the right unit.</li>
+   <li data-en="Your logo and brand colours, if you want them in the end card." data-ru="Логотип и цвета бренда, если нужны в финальном кадре.">Your logo and brand colours, if you want them in the end card.</li>
+   <li data-en="In Dubai: your Trakheesi permit number and QR code for the ad." data-ru="Для Дубая: номер разрешения Trakheesi и QR-код для рекламы.">In Dubai: your Trakheesi permit number and QR code for the ad.</li>
+  </ul>
+ </div>
+ <div>
+  <h2 data-en="Straight answers" data-ru="Честно о главном">Straight answers</h2>
+  <div class="second">
+   <video src="r_house2.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Second example: garden to living room"></video>
+   <ul class="clean">
+    <li data-en="It is a visualisation made with generative video. We label it as such and never add views, balconies or floors that are not in your design." data-ru="Это визуализация, сделанная генеративным видео. Мы так её и подписываем и не дорисовываем виды, балконы или этажи, которых нет в проекте.">It is a visualisation made with generative video. We label it as such and never add views, balconies or floors that are not in your design.</li>
+    <li data-en="We do not promise views or sales. We promise a video you are not ashamed to show buyers." data-ru="Мы не обещаем просмотры и продажи. Обещаем ролик, который не стыдно показать покупателям.">We do not promise views or sales. We promise a video you are not ashamed to show buyers.</li>
+   </ul>
+  </div>
+  <p class="note" data-en="Videos on this page are examples of the method." data-ru="Ролики на этой странице — примеры метода.">Videos on this page are examples of the method.</p>
+ </div>
+</div></section>
+
+<footer class="band" id="contact"><div class="wrap row">
+ <div>
+  <h2 style="margin-bottom:8px" data-en="Send one project, get one free flythrough" data-ru="Пришлите один проект — получите один пролёт бесплатно">Send one project, get one free flythrough</h2>
+  <p style="color:#bcd2e0" data-en="Write in Telegram or WhatsApp. English and Russian." data-ru="Пишите в Telegram или WhatsApp. Английский и русский.">Write in Telegram or WhatsApp. English and Russian.</p>
+ </div>
+ <div class="contact">
+  <div>Telegram: <a href="https://t.me/gwuappo">@gwuappo</a></div>
+  <div style="margin-top:10px">WhatsApp: <a href="https://wa.me/66616232810">+66 61 623 2810</a></div>
+ </div>
+</div></footer>
+
+<script>
+{
+ const set = l => {
+  document.documentElement.lang = l;
+  for (const el of document.querySelectorAll('[data-en]')) el.textContent = el.dataset[l];
+  document.getElementById('b-en').setAttribute('aria-pressed', l === 'en');
+  document.getElementById('b-ru').setAttribute('aria-pressed', l === 'ru');
+  try { localStorage.setItem('wt-lang', l); } catch (e) {}
+ };
+ document.getElementById('b-en').addEventListener('click', () => set('en'));
+ document.getElementById('b-ru').addEventListener('click', () => set('ru'));
+ let start = 'en';
+ try { start = location.hash === '#ru' ? 'ru' : (localStorage.getItem('wt-lang') || 'en'); } catch (e) {}
+ set(start);
+}
+</script>
+</body>
+</html>
