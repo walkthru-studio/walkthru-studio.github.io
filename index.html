@@ -48,7 +48,7 @@ nav{display:flex;gap:12px;align-items:center;justify-content:space-between;paddi
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 .terms{font-size:14px;color:var(--mute);margin:20px 0 0}
 
-.strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(8px,1.2vw,16px);padding:0 max(5vw,20px);max-width:calc(1280px + 2*max(5vw,20px));margin:0 auto}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1.2vw,16px);padding:0 max(5vw,20px);max-width:calc(1280px + 2*max(5vw,20px));margin:0 auto}
 .clip{display:block;padding:0;border:0;background:var(--panel);border-radius:clamp(8px,1vw,14px);overflow:hidden;cursor:zoom-in;aspect-ratio:9/16}
 .clip video{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
 /* r_viral is a filmed monitor with a caption on top: show only the screen. */
@@ -83,12 +83,14 @@ dialog::backdrop{background:rgba(3,4,6,.9)}
 .frame.screen video{margin-top:-46.2%}
 dialog .x{position:absolute;top:-8px;right:-56px;width:44px;height:44px;border-radius:8px;border:0;background:rgba(255,255,255,.14);color:#fff;font:400 24px/1 Montserrat,sans-serif;cursor:pointer}
 
-.inter{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center}
+.inter{display:grid;grid-template-columns:minmax(0,560px) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center}
 .screenshot{position:relative;overflow:hidden;border-radius:14px;border:1px solid var(--line);background:#000;aspect-ratio:1/.782}
 .screenshot video{display:block;width:100%;margin-top:-46.2%}
 .inter ul.clean{margin-top:8px}
 .inter .price{color:var(--blue);margin-top:24px}
-@media(max-width:900px){.inter{grid-template-columns:minmax(0,1fr)}.screenshot{max-width:340px}}
+.demos{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(0,1fr);gap:12px;align-items:end}
+.demos .clip{cursor:zoom-in}
+@media(max-width:900px){.inter{grid-template-columns:minmax(0,1fr)}.demos{max-width:520px}}
 @media(max-width:900px){
  .links{display:none}
  .steps,.ladder{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -97,9 +99,7 @@ dialog .x{position:absolute;top:-8px;right:-56px;width:44px;height:44px;border-r
 }
 @media(max-width:640px){
  .cta .pill{flex:1 1 100%}
- .strip{grid-template-columns:repeat(6,minmax(0,1fr))}
- .clip{grid-column:span 2}
- .clip:nth-child(4){grid-column:2/span 2}
+ .strip{grid-template-columns:repeat(2,minmax(0,1fr))}
  .two,.steps,.ladder{grid-template-columns:minmax(0,1fr)}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -121,10 +121,10 @@ dialog .x{position:absolute;top:-8px;right:-56px;width:44px;height:44px;border-r
  </nav>
  <div class="hero" id="top"><div class="wrap">
   <h1><span data-en="Your renders" data-ru="Ваши рендеры">Your renders</span><span class="box" data-en="Flown into the apartment" data-ru="Пролётом в квартиру">Flown into the apartment</span></h1>
-  <p class="lead" data-en="The camera flies up to your building, over the terrace and into the living room. Made from the renders you already have." data-ru="Камера подлетает к дому, проходит над террасой и заходит в гостиную. Делаем из рендеров, которые у вас уже есть.">The camera flies up to your building, over the terrace and into the living room. Made from the renders you already have.</p>
+  <p class="lead" data-en="A flythrough video from your renders: the camera flies up to the building and into the apartment. Or a full interactive project site where buyers pick a floor and fly inside." data-ru="Ролик-пролёт по вашим рендерам: камера подлетает к дому и заходит в квартиру. Или целый интерактивный сайт проекта, где покупатель сам выбирает этаж и влетает внутрь.">A flythrough video from your renders: the camera flies up to the building and into the apartment. Or a full interactive project site where buyers pick a floor and fly inside.</p>
   <div class="cta">
    <a class="pill" href="#contact" data-en="Get a free trial video" data-ru="Получить пробный ролик">Get a free trial video</a>
-   <a class="pill ghost" href="#how" data-en="How it works" data-ru="Как это делается">How it works</a>
+   <a class="pill ghost" href="#interactive" data-en="See the interactive site" data-ru="Смотреть интерактивный сайт">See the interactive site</a>
   </div>
   <p class="terms" data-en="Ready in 2–3 days. Vertical 9:16 for Reels and ads. No new 3D modelling." data-ru="Готово за 2–3 дня. Вертикальный формат 9:16 для Reels и рекламы. Без нового 3D-моделирования.">Ready in 2–3 days. Vertical 9:16 for Reels and ads. No new 3D modelling.</p>
  </div></div>
@@ -132,7 +132,6 @@ dialog .x{position:absolute;top:-8px;right:-56px;width:44px;height:44px;border-r
   <button class="clip" data-src="r_towers.mp4" aria-label="Open example: towers"><video src="r_towers.mp4#t=0.1" muted loop playsinline preload="metadata"></video></button>
   <button class="clip" data-src="r_house2.mp4" aria-label="Open example: house"><video src="r_house2.mp4#t=0.1" muted loop playsinline preload="metadata"></video></button>
   <button class="clip" data-src="r_burj2.mp4" aria-label="Open example: skyscraper"><video src="r_burj2.mp4#t=0.1" muted loop playsinline preload="metadata"></video></button>
-  <button class="clip" data-src="r_stadio.mp4" aria-label="Open example: stadium"><video src="r_stadio.mp4#t=0.1" muted loop playsinline preload="metadata"></video></button>
   <button class="clip screen" data-src="r_viral.mp4" aria-label="Open example: interior"><video src="r_viral.mp4#t=0.1" muted loop playsinline preload="metadata"></video></button>
  </div>
 </header>
@@ -159,7 +158,10 @@ dialog .x{position:absolute;top:-8px;right:-56px;width:44px;height:44px;border-r
 </div></section>
 
 <section class="band tight" id="interactive"><div class="wrap inter">
- <div class="screenshot"><video src="r_viral.mp4#t=0.1" autoplay muted loop playsinline preload="metadata" aria-label="Interactive project site: the buyer picks a floor and flies into the apartment"></video></div>
+ <div class="demos">
+  <div class="screenshot"><video src="r_viral.mp4#t=0.1" autoplay muted loop playsinline preload="metadata" aria-label="Interactive project site: the buyer picks a floor and flies into the apartment"></video></div>
+  <button class="clip" data-src="r_stadio.mp4" aria-label="Open example: stadium, pick a seat"><video src="r_stadio.mp4#t=0.1" muted loop playsinline preload="metadata"></video></button>
+ </div>
  <div>
   <h2><span data-en="Interactive site" data-ru="Интерактивный сайт">Interactive site</span><span class="box" data-en="They pick the floor" data-ru="Покупатель выбирает этаж">They pick the floor</span></h2>
   <p data-en="A page for your project where the buyer moves around the tower, picks a floor and flies through the glass into the apartment, then walks room by room." data-ru="Страница вашего проекта: покупатель облетает башню, выбирает этаж, влетает через стекло в квартиру и проходит по комнатам.">A page for your project where the buyer moves around the tower, picks a floor and flies through the glass into the apartment, then walks room by room.</p>
