@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -21,7 +21,7 @@ a{color:inherit}
 .band{padding:clamp(48px,7vw,110px) max(5vw,16px)}
 .wrap{max-width:1280px;margin:0 auto}
 header{position:relative;min-height:100svh;color:#fff;display:flex;flex-direction:column;overflow:hidden;background:#222}
-header>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+header>.bg{position:absolute;inset:0;overflow:hidden;pointer-events:none}header>.bg iframe{position:absolute;top:50%;left:50%;width:max(100vw,177.78svh);height:max(56.25vw,100svh);transform:translate(-50%,-50%) scale(1.15);border:0}
 header::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,0) 30%,rgba(0,0,0,.1) 60%,rgba(0,0,0,.55))}
 nav,.hero{position:relative;z-index:1}
 nav{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:20px max(5vw,16px)}
@@ -62,7 +62,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;a
 </head>
 <body>
 <header>
- <video src="r_towers.mp4" autoplay muted loop playsinline preload="auto" aria-label="Example flythrough video"></video>
+ <div class="bg"><iframe src="https://www.youtube-nocookie.com/embed/1A7uOdk9Sng?autoplay=1&mute=1&loop=1&playlist=1A7uOdk9Sng&controls=0&start=45&playsinline=1&rel=0&modestbranding=1&iv_load_policy=3&disablekb=1" title="Example flythrough by renderdrop" allow="autoplay; encrypted-media" tabindex="-1"></iframe></div>
  <nav>
   <div class="logo">walkthru <span>studio</span></div>
   <div class="navr">
