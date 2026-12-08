@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -20,7 +20,7 @@ p{margin:0 0 12px;max-width:62ch}
 a{color:inherit}
 .band{padding:clamp(48px,7vw,110px) max(5vw,16px)}
 .wrap{max-width:1280px;margin:0 auto}
-header{position:relative;min-height:100svh;color:#fff;display:flex;flex-direction:column;overflow:hidden;background:#222}
+header{position:relative;min-height:88svh;color:#fff;display:flex;flex-direction:column;overflow:hidden;background:radial-gradient(120% 90% at 80% 0%,#3a2f27 0%,#1b1916 60%)}
 header>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 header::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,0) 30%,rgba(0,0,0,.1) 60%,rgba(0,0,0,.55))}
 nav,.hero{position:relative;z-index:1}
@@ -52,6 +52,7 @@ ul.clean{list-style:none;padding:0;margin:0}
 ul.clean li{padding:16px 0;border-bottom:1px solid var(--line)}
 .second{display:flex;gap:20px;align-items:flex-start}
 .second video{width:170px;aspect-ratio:9/16;object-fit:cover;border-radius:20px;flex:none;background:#ccc}
+.reel{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}.reel video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:20px;background:#ccc;display:block}@media(max-width:900px){.reel{grid-template-columns:repeat(5,70%);overflow-x:auto;scroll-snap-type:x mandatory}.reel video{scroll-snap-align:start}}
 .note{font-size:13px;color:var(--mute);margin-top:16px}
 footer.band{background:var(--dark);color:#f2efe9}
 footer .row{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;align-items:flex-end}
@@ -62,7 +63,6 @@ footer .row{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;a
 </head>
 <body>
 <header>
- <video src="r_towers.mp4" autoplay muted loop playsinline preload="auto" aria-label="Example flythrough video"></video>
  <nav>
   <div class="logo">walkthru <span>studio</span></div>
   <div class="navr">
@@ -79,8 +79,19 @@ footer .row{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;a
    <div><strong>0</strong><span data-en="new 3D modelling" data-ru="нового 3D-моделирования">new 3D modelling</span></div>
   </div>
  </div>
- <div class="tag" data-en="Example of the method" data-ru="Пример метода">Example of the method</div>
 </header>
+
+<section class="band"><div class="wrap">
+ <h2 data-en="Examples" data-ru="Примеры">Examples</h2>
+ <div class="reel">
+  <video src="r_towers.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Example flythrough"></video>
+  <video src="r_house2.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Example flythrough"></video>
+  <video src="r_burj2.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Example flythrough"></video>
+  <video src="r_stadio.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Example flythrough"></video>
+  <video src="r_viral.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Example flythrough"></video>
+ </div>
+ <p class="note" data-en="Examples of the method." data-ru="Примеры метода.">Examples of the method.</p>
+</div></section>
 
 <section class="band"><div class="wrap">
  <h2 data-en="How it works" data-ru="Как это делается">How it works</h2>
@@ -95,7 +106,7 @@ footer .row{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;a
 <section class="band" style="padding-top:0"><div class="wrap">
  <h2 data-en="Start small, grow when it works" data-ru="Начните с малого, расширяйте, когда сработает">Start small, grow when it works</h2>
  <div class="ladder">
-  <div class="rung"><h3 data-en="Trial flythrough" data-ru="Пробный пролёт">Trial flythrough</h3><div class="for" data-en="One 20–30 s video of one project." data-ru="Один ролик 20–30 с по одному проекту.">One 20–30 s video of one project.</div><div class="price" data-en="Free — you cover generation (about $30)" data-ru="Бесплатно — вы оплачиваете генерацию (около $30)">Free — you cover generation (about $30)</div></div>
+  <div class="rung"><h3 data-en="Trial flythrough" data-ru="Пробный пролёт">Trial flythrough</h3><div class="for" data-en="One 20–30 s video of one project." data-ru="Один ролик 20–30 с по одному проекту.">One 20–30 s video of one project.</div><div class="price" data-en="Free, generation on us" data-ru="Бесплатно, генерация за наш счёт">Free, generation on us</div></div>
   <div class="rung"><h3 data-en="Launch pack" data-ru="Пакет запуска">Launch pack</h3><div class="for" data-en="For developers opening sales: flythrough, room tours, ad cuts in three formats." data-ru="Для застройщика на старте продаж: пролёт, туры по комнатам, нарезки для рекламы в трёх форматах.">For developers opening sales: flythrough, room tours, ad cuts in three formats.</div><div class="price" data-en="Price on request" data-ru="Цена по запросу">Price on request</div></div>
   <div class="rung"><h3 data-en="Monthly content" data-ru="Контент каждый месяц">Monthly content</h3><div class="for" data-en="For agencies with a steady flow of listings: 8–12 Reels a month in the formats that are working in your market right now." data-ru="Для агентств с постоянным потоком объектов: 8–12 Reels в месяц в форматах, которые сейчас работают на вашем рынке.">For agencies with a steady flow of listings: 8–12 Reels a month in the formats that are working in your market right now.</div><div class="price" data-en="Price on request" data-ru="Цена по запросу">Price on request</div></div>
   <div class="rung"><h3 data-en="Your own system" data-ru="Своя система">Your own system</h3><div class="for" data-en="Set up on your account: finds Reels that went viral in your niche, explains why, remakes the idea with your projects, an avatar of your sales manager (with consent), scheduled publishing." data-ru="Ставится на ваш аккаунт: находит Reels, которые залетели в вашей нише, объясняет почему, переделывает идею под ваши проекты, аватар вашего менеджера (с его согласия), публикация по расписанию.">Set up on your account: finds Reels that went viral in your niche, explains why, remakes the idea with your projects, an avatar of your sales manager (with consent), scheduled publishing.</div><div class="price" data-en="Price on request" data-ru="Цена по запросу">Price on request</div></div>
@@ -115,7 +126,6 @@ footer .row{display:flex;flex-wrap:wrap;gap:28px;justify-content:space-between;a
  <div>
   <h2 data-en="Straight answers" data-ru="Честно о главном">Straight answers</h2>
   <div class="second">
-   <video src="r_house2.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Second example: garden to living room"></video>
    <ul class="clean">
     <li data-en="It is a visualisation made with generative video. We label it as such and never add views, balconies or floors that are not in your design." data-ru="Это визуализация, сделанная генеративным видео. Мы так её и подписываем и не дорисовываем виды, балконы или этажи, которых нет в проекте.">It is a visualisation made with generative video. We label it as such and never add views, balconies or floors that are not in your design.</li>
     <li data-en="We do not promise views or sales. We promise a video you are not ashamed to show buyers." data-ru="Мы не обещаем просмотры и продажи. Обещаем ролик, который не стыдно показать покупателям.">We do not promise views or sales. We promise a video you are not ashamed to show buyers.</li>
