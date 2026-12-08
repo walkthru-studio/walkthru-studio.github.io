@@ -83,12 +83,12 @@ dialog::backdrop{background:rgba(3,4,6,.9)}
 .frame.screen video{margin-top:-46.2%}
 dialog .x{position:absolute;top:-8px;right:-56px;width:44px;height:44px;border-radius:8px;border:0;background:rgba(255,255,255,.14);color:#fff;font:400 24px/1 Montserrat,sans-serif;cursor:pointer}
 
-.inter{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center}
+.inter{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center}
 .screenshot{position:relative;overflow:hidden;border-radius:14px;border:1px solid var(--line);background:#000;aspect-ratio:1/.782}
 .screenshot video{display:block;width:100%;margin-top:-46.2%}
 .inter ul.clean{margin-top:8px}
 .inter .price{color:var(--blue);margin-top:24px}
-@media(max-width:900px){.inter{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.inter{grid-template-columns:minmax(0,1fr)}.screenshot{max-width:340px}}
 @media(max-width:900px){
  .links{display:none}
  .steps,.ladder{grid-template-columns:repeat(2,minmax(0,1fr))}
